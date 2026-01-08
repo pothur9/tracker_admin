@@ -4,10 +4,10 @@ import { api } from '@/lib/api'
 import { useAuth } from '@/context/AuthContext'
 import { useRouter } from 'next/navigation'
 
-// Cloudinary configuration
-const CLOUDINARY_CLOUD_NAME = 'dxruv6swh'
-const CLOUDINARY_UPLOAD_PRESET = 'profilephoto'
-const CLOUDINARY_API_URL = 'https://api.cloudinary.com/v1_1'
+// Cloudinary configuration from environment variables
+const CLOUDINARY_CLOUD_NAME = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || 'dxruv6swh'
+const CLOUDINARY_UPLOAD_PRESET = process.env.NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET || 'profilephoto'
+const CLOUDINARY_API_URL = process.env.NEXT_PUBLIC_CLOUDINARY_API_URL || 'https://api.cloudinary.com/v1_1'
 
 export default function AdminSchools() {
   const { adminToken } = useAuth()
