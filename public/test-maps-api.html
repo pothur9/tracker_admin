@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Google Maps API Key Test</title>
+    <style>
+        #map {
+            height: 400px;
+            width: 100%;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <h1>Google Maps API Key Test</h1>
+    <div id="status"></div>
+    <div id="map"></div>
+
+    <script>
+        const API_KEY = 'AIzaSyDrmfXA6E3GNWKvL9TrqN8CXdRVJXJAdK0';
+        const statusDiv = document.getElementById('status');
+
+        function initMap() {
+            statusDiv.innerHTML = '<div class="status success">✓ API Key is working! Map loaded successfully.</div>';
+            
+            const map = new google.maps.Map(document.getElementById('map'), {
+                center: { lat: 12.9564672, lng: 77.594624 },
+                zoom: 13
+            });
+
+            // Add a marker
+            new google.maps.Marker({
+                position: { lat: 12.9564672, lng: 77.594624 },
+                map: map,
+                title: 'Test Location'
+            });
+        }
+
+        function handleError() {
+            statusDiv.innerHTML = `
+                <div class="status error">
+                    <strong>✗ API Key Error</strong><br>
+                    <p>The API key is not working. Possible issues:</p>
+                    <ol>
+                        <li><strong>Maps JavaScript API not enabled:</strong> Go to <a href="https://console.cloud.google.com/apis/library/maps-backend.googleapis.com" target="_blank">Google Cloud Console</a> and enable "Maps JavaScript API"</li>
+                        <li><strong>API restrictions:</strong> Check if the key has API restrictions that block Maps JavaScript API</li>
+                        <li><strong>Referrer restrictions:</strong> Add "localhost" or "*" to allowed referrers</li>
+                        <li><strong>Billing not enabled:</strong> Google Maps requires billing to be enabled</li>
+                    </ol>
+                    <p>Check the browser console (F12) for detailed error messages.</p>
+                </div>
+            `;
+        }
+
+        window.initMap = initMap;
+        window.gm_authFailure = handleError;
+    </script>
+
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDrmfXA6E3GNWKvL9TrqN8CXdRVJXJAdK0&callback=initMap"
+        onerror="handleError()">
+    </script>
+</body>
+</html>

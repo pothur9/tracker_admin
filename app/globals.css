@@ -1,0 +1,34 @@
+:root{ --bg:#f8fafc; --panel:#ffffff; --muted:#64748b; --text:#0f172a; --primary:#2563eb; --danger:#ef4444; --border:#e2e8f0; --hover:#eff6ff; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"}
+a{color:inherit;text-decoration:none}
+.container{max-width:none;width:100%;margin:24px auto;padding:0 16px}
+.nav{display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--panel);padding:12px 16px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+.nav .brand{font-weight:700;letter-spacing:.3px}
+.nav a{padding:8px 10px;border-radius:8px;color:var(--muted)}
+.nav a.active, .nav a:hover{color:var(--text);background:var(--hover)}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:16px;box-shadow:0 1px 2px rgba(2,6,23,0.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.input{width:100%;padding:10px 12px;background:#ffffff;border:1px solid var(--border);border-radius:10px;color:var(--text)}
+.row{display:flex;gap:12px;align-items:center}
+.btn{background:#ffffff;border:1px solid var(--border);color:var(--text);padding:10px 14px;border-radius:10px;cursor:pointer}
+.btn:hover{background:var(--hover)}
+.btn.primary{background:var(--primary);border-color:#1d4ed8;color:#ffffff}
+.btn.primary:hover{background:#1d4ed8}
+.btn.danger{background:var(--danger);border-color:#b91c1c;color:#ffffff}
+.label{font-size:12px;color:var(--muted);margin-bottom:6px}
+.card h3{margin:0 0 8px 0}
+.table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.table th,.table td{padding:10px;border-bottom:1px solid var(--border);text-align:left}
+.table th{background:#f1f5f9;color:#0f172a}
+.small{font-size:12px;color:var(--muted)}
+
+/* CRM-style layout */
+.layout{display:grid;grid-template-columns:240px 1fr;gap:16px}
+.sidebar{background:#ffffff;border:1px solid var(--border);border-radius:12px;padding:12px;height:calc(100vh - 120px);position:sticky;top:72px;overflow:auto}
+.side-header{font-weight:700;margin:8px 8px 12px 8px}
+.side-nav{display:flex;flex-direction:column;gap:6px}
+.side-link{padding:10px 12px;border-radius:8px;color:var(--muted);border:1px solid transparent}
+.side-link:hover{background:var(--hover);color:var(--text)}
+.side-link.active{background:var(--hover);border-color:var(--border);color:#0f172a}
+.content{min-height:60vh}
