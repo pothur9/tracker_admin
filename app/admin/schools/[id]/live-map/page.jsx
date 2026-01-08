@@ -4,7 +4,7 @@ import { fetchSchoolRouteHistory, api } from '@/lib/api'
 import { useAuth } from '@/context/AuthContext'
 import { useParams, useRouter } from 'next/navigation'
 
-const GOOGLE_MAPS_API_KEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || 'AIzaSyDrmfXA6E3GNWKvL9TrqN8CXdRVJXJAdK0'
+const GOOGLE_MAPS_API_KEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
 
 // Route colors for different drivers
 const DRIVER_COLORS = [
