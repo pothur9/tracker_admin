@@ -32,3 +32,73 @@ a{color:inherit;text-decoration:none}
 .side-link:hover{background:var(--hover);color:var(--text)}
 .side-link.active{background:var(--hover);border-color:var(--border);color:#0f172a}
 .content{min-height:60vh}
+
+/* ---------- Login page ---------- */
+.login-wrap{min-height:calc(100vh - 220px);display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eef2ff 0%,#f8fafc 50%,#eff6ff 100%);padding:24px}
+.login-card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:32px;width:100%;max-width:400px;box-shadow:0 10px 40px rgba(2,6,23,.08)}
+.login-brand{text-align:center;margin-bottom:20px}
+.login-brand h1{margin:8px 0 2px;font-size:22px}
+.login-brand p{margin:0;color:var(--muted);font-size:13px}
+.login-logo{font-size:36px}
+.role-tabs{display:flex;gap:8px;background:#f1f5f9;border-radius:10px;padding:4px;margin-bottom:18px}
+.role-tab{flex:1;padding:9px;border:none;background:transparent;border-radius:8px;cursor:pointer;color:var(--muted);font-weight:600;font-size:13px}
+.role-tab.active{background:var(--panel);color:var(--primary);box-shadow:0 1px 3px rgba(2,6,23,.12)}
+.login-btn{width:100%;margin-top:18px;padding:12px;font-size:14px;font-weight:600}
+.login-error{background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;border-radius:8px;padding:8px 10px;font-size:13px;margin-top:12px}
+.login-foot{margin-top:16px;padding-top:14px;border-top:1px solid var(--border);text-align:center;font-size:12px;color:var(--muted)}
+
+/* ---------- Dashboard / stat cards ---------- */
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:16px}
+.stat-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px 20px;display:flex;align-items:center;gap:14px}
+.stat-ico{width:44px;height:44px;border-radius:10px;background:#eff6ff;display:flex;align-items:center;justify-content:center;font-size:20px}
+.stat-val{font-size:26px;font-weight:700;line-height:1.1}
+.stat-lbl{font-size:12px;color:var(--muted)}
+
+/* ---------- Tabs ---------- */
+.tabs{display:flex;gap:8px;border-bottom:1px solid var(--border);margin-bottom:16px;flex-wrap:wrap}
+.tab{padding:10px 14px;border:none;background:none;cursor:pointer;color:var(--muted);font-weight:600;font-size:13px;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.active{color:var(--primary);border-bottom-color:var(--primary)}
+
+/* ---------- School cards ---------- */
+.school-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;transition:box-shadow .15s}
+.school-card:hover{box-shadow:0 6px 20px rgba(2,6,23,.10)}
+.school-card h3{margin:0}
+.school-card .small{margin:0}
+.bus-chip{display:inline-flex;align-items:center;gap:6px;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600;width:fit-content}
+.badge{display:inline-flex;align-items:center;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:700}
+.badge.green{background:#dcfce7;color:#166534}
+.badge.red{background:#fee2e2;color:#991b1b}
+.badge.gray{background:#f1f5f9;color:#475569}
+.page-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.page-head h2{margin:0}
+.empty{padding:32px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--border);border-radius:12px}
+
+/* ---------- Per-bus mini maps ---------- */
+.bus-map{width:100%;border-radius:10px}
+.bus-map-mini{height:170px;cursor:pointer}
+.bus-map-big{height:100%;width:100%}
+.nomap{height:170px;border:1px dashed var(--border);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--muted);font-size:13px;background:#f8fafc}
+.nomap-big{height:100%}
+.bus-tile{background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden;cursor:pointer;transition:box-shadow .15s,transform .15s}
+.bus-tile:hover{box-shadow:0 6px 20px rgba(2,6,23,.12);transform:translateY(-2px)}
+.bus-tile-head{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.map-modal{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
+.map-modal-inner{background:var(--panel);border-radius:14px;width:min(1000px,94vw);height:min(80vh,720px);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(2,6,23,.4)}
+.map-modal-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--border)}
+.map-modal-body{flex:1;padding:8px}
+
+/* ---------- Top bar & footer ---------- */
+.app-shell{min-height:100vh;display:flex;flex-direction:column}
+.app-body{flex:1;width:100%;max-width:1440px;margin:0 auto;padding:20px 20px 40px}
+.topbar{background:#ffffff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50}
+.topbar-inner{max-width:1440px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topbar-brand{display:flex;align-items:center;gap:12px}
+.topbar-logo{width:42px;height:42px;object-fit:contain;border-radius:10px;border:1px solid var(--border);background:#fff}
+.topbar-name{font-weight:800;font-size:16px;letter-spacing:.2px}
+.topbar-sub{font-size:11px;color:var(--muted)}
+.footer{border-top:1px solid var(--border);background:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:640px){ .topbar-inner{flex-wrap:wrap} .topbar-name{font-size:14px} }
+
+/* ---------- Field validation ---------- */
+.input-invalid{border-color:#ef4444 !important;background:#fef2f2}
+.field-error{color:#b91c1c;font-size:12px;margin-top:4px}
